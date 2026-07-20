@@ -1,0 +1,13 @@
+# docs/architecture/
+
+存放架构设计文档：分层（Controller → Service → Mapper）、模块边界、跨端协作与关键技术决策。
+
+## 建议文档
+
+- 系统上下文与模块划分
+- 分层职责与依赖方向
+- ADR（架构决策记录）
+
+## 命名约定
+
+使用小写与中划线，例如 `overview.md`、`adr-001-flyway.md`。

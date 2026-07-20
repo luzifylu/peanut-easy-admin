@@ -1,0 +1,30 @@
+# backend/
+
+后端工程目录占位。正式代码初始化后，本文件可删除或保留作目录说明。
+
+## 用途
+
+存放 Spring Boot 后端源码：接口、业务编排、持久化、公共能力与 Flyway 迁移。
+
+## 推荐目录（对齐宪章）
+
+```text
+backend/
+└── src/main/
+    ├── java/.../
+    │   ├── controller/   # 瘦 HTTP 层：参数绑定、校验、调用 Service、统一响应
+    │   ├── service/      # 业务编排、事务边界、领域规则
+    │   ├── mapper/       # MyBatis-Plus Mapper
+    │   ├── domain/       # 实体 / DTO
+    │   └── common/       # 统一返回结构、全局异常、审计字段填充等
+    └── resources/
+        ├── db/migration/ # Flyway 脚本（结构变更唯一入口）
+        └── mapper/       # XML Mapper（如需要）
+```
+
+## 分层约束
+
+- Controller **不得**包含业务规则、事务或多步骤编排。
+- Service **负责**用例编排与跨 Mapper/Service 协调。
+- 核心表实体须含审计字段；删除默认逻辑删除。
+- Schema 变更必须提交 Flyway 迁移，禁止对共享环境手工 DDL。

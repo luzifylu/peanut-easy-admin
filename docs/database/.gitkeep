@@ -1,0 +1,13 @@
+# docs/database/
+
+存放数据模型与库表文档：表结构、审计字段、逻辑删除约定，以及 Flyway 使用说明。
+
+## 建议文档
+
+- 核心表与 ER 说明
+- 审计字段 / 软删除字段规范
+- Flyway 版本与迁移约定
+
+## 命名约定
+
+使用小写与中划线，例如 `schema-overview.md`、`audit-fields.md`。结构变更脚本本身放在 `backend/.../db/migration/`。

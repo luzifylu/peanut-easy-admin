@@ -1,0 +1,133 @@
+# -----------------------------------------------------------------------------
+# Peanut Easy Admin — 根目录 .gitignore
+# 技术栈：Java 17 / Spring Boot / Maven · Vue 3 / TypeScript / Node
+# -----------------------------------------------------------------------------
+
+# ===== OS =====
+.DS_Store
+.DS_Store?
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# ===== IDE / Editor =====
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.shared
+*.swp
+*.swo
+*~
+
+# ===== 环境与密钥（禁止提交） =====
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.p12
+*.jks
+*.keystore
+credentials.json
+secrets/
+**/application-local.yml
+**/application-local.yaml
+**/application-local.properties
+
+# ===== 日志与临时文件 =====
+logs/
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.pid
+*.seed
+.cache/
+
+# ===== Java / Maven / Spring Boot（backend） =====
+target/
+!.mvn/wrapper/maven-wrapper.jar
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+.mtj.tmp/
+
+# Gradle（若后续使用）
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ===== Node / Vue / 前端（frontend） =====
+node_modules/
+dist/
+dist-ssr/
+.output/
+.nuxt/
+.vite/
+.turbo/
+*.local
+.npm/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+pnpm-lock.yaml.bak
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# 前端测试与覆盖率
+coverage/
+*.lcov
+.nyc_output/
+cypress/videos/
+cypress/screenshots/
+playwright-report/
+test-results/
+
+# TypeScript
+*.tsbuildinfo
+
+# ===== 测试 / 覆盖率（通用） =====
+**/jacoco/
+**/surefire-reports/
+**/failsafe-reports/
+
+# ===== 数据库本地文件 =====
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+
+# ===== 压缩与备份 =====
+*.7z
+*.dmg
+*.gz
+*.iso
+*.rar
+*.zip
+*.tar
+*.tgz
+
+# ===== 杂项 =====
+.history/
+.claude/
+*.code-workspace

@@ -1,0 +1,18 @@
+# docs/development/
+
+存放开发指南：本地环境搭建、配置项、启动步骤、协作与提交流程。
+
+## 已有文档
+
+- [backend-conventions.md](./backend-conventions.md) — 后端开发规范（分层、响应、异常、Flyway 等）
+- [git-commit-conventions.md](./git-commit-conventions.md) — Git 提交与分支命名规范
+
+## 建议继续补充
+
+- 快速开始 / 环境变量说明（`getting-started.md`、`env-config.md`）
+- 前端开发规范
+- 分支、评审与宪章合规检查清单
+
+## 命名约定
+
+使用小写与中划线，例如 `getting-started.md`、`backend-conventions.md`。
