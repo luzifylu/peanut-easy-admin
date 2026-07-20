@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peanut Easy Admin · Linear Prototype</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-theme="dark">
+  <div id="app">
+    <section id="loginView" class="login-view">
+      <div class="login-shell">
+        <div class="login-brand-panel">
+          <div class="noise"></div>
+          <div class="brand">
+            <div class="logo-mark"><span></span></div>
+            <div>
+              <strong>Peanut</strong>
+              <small>EASY ADMIN</small>
+            </div>
+          </div>
+
+          <div class="login-copy">
+            <span class="pill">MODULAR ADMIN CORE</span>
+            <h1>小内核，<br />大能量。</h1>
+            <p>基于 JDK 17、Spring Boot 3.x 与 Sa-Token 的轻量后台管理系统。</p>
+          </div>
+
+          <div class="login-features">
+            <div><i>01</i><span>账号负责认证</span></div>
+            <div><i>02</i><span>用户负责授权</span></div>
+            <div><i>03</i><span>模块化单体架构</span></div>
+          </div>
+        </div>
+
+        <div class="login-form-panel">
+          <button class="theme-toggle login-theme" data-theme-toggle title="切换主题">☾</button>
+          <div class="login-form">
+            <div class="mobile-brand">
+              <div class="logo-mark small"><span></span></div>
+              <div><strong>Peanut</strong><small>EASY ADMIN</small></div>
+            </div>
+            <p class="kicker">WELCOME BACK</p>
+            <h2>登录管理后台</h2>
+            <p class="subtle">输入账号信息以继续。</p>
+
+            <label>用户名</label>
+            <div class="input-box"><span>⌁</span><input id="username" value="admin" /></div>
+            <label>密码</label>
+            <div class="input-box"><span>⌾</span><input id="password" type="password" value="admin123" /><button id="passwordToggle" type="button">显示</button></div>
+
+            <div class="login-row">
+              <label class="check"><input id="rememberMe" type="checkbox" checked /><span>记住我</span></label>
+              <a href="javascript:void(0)" id="forgotPassword">忘记密码？</a>
+            </div>
+
+            <button id="loginBtn" class="primary-btn login-btn" type="button">进入系统</button>
+            <p class="demo-account" id="loginHint">演示账号：admin / admin123</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="adminView" class="admin-view hidden">
+      <div id="sidebarOverlay" class="sidebar-overlay"></div>
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <div class="brand compact">
+            <div class="logo-mark small"><span></span></div>
+            <div class="brand-text"><strong>Peanut</strong><small>EASY ADMIN</small></div>
+          </div>
+          <button id="collapseBtn" class="icon-btn" type="button" title="折叠侧边栏">‹</button>
+        </div>
+
+        <nav class="sidebar-nav" id="sidebarNav" aria-label="主导航"></nav>
+
+        <div class="sidebar-user">
+          <div class="avatar" id="sidebarAvatar">路</div>
+          <div class="sidebar-user-text"><strong id="sidebarDisplayName">路明非</strong><small>超级管理员</small></div>
+          <button class="icon-btn" type="button" id="sidebarMoreBtn" title="更多">•••</button>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button id="mobileBtn" class="icon-btn mobile-btn" type="button" title="打开菜单">☰</button>
+            <div>
+              <div class="breadcrumb" id="breadcrumbTrail">Peanut / <span id="breadcrumb">工作台</span></div>
+              <h2 id="pageTitle">工作台</h2>
+            </div>
+          </div>
+          <div class="top-actions">
+            <div class="search-box" id="openCommandBtn" title="打开命令面板">
+              <span>⌕</span>
+              <input id="globalSearch" placeholder="搜索菜单、功能..." readonly />
+              <kbd>⌘ K</kbd>
+            </div>
+            <button class="icon-btn" type="button" id="helpBtn" title="快捷键 (?)">?</button>
+            <button class="icon-btn" type="button" data-theme-toggle title="切换主题">☾</button>
+            <button class="icon-btn notification" type="button" id="notificationBtn" title="通知">♢<i></i></button>
+            <button class="user-menu" type="button" id="userMenuBtn" title="用户菜单">
+              <div class="avatar small" id="topAvatar">路</div><span id="topUsername">admin</span><b>⌄</b>
+            </button>
+          </div>
+        </header>
+
+        <div id="tabsBar" class="tabs-bar"></div>
+        <section id="content" class="content"></section>
+      </main>
+    </section>
+  </div>
+
+  <div id="lockOverlay" class="lock-overlay hidden">
+    <div class="lock-card">
+      <div class="logo-mark small"><span></span></div>
+      <h3>屏幕已锁定</h3>
+      <p>输入密码以解锁（演示：admin123）</p>
+      <div class="input-box"><span>⌾</span><input id="lockPassword" type="password" placeholder="解锁密码" /></div>
+      <button id="unlockBtn" class="primary-btn login-btn" type="button">解锁</button>
+      <button id="lockLogoutBtn" class="btn lock-logout" type="button">退出登录</button>
+    </div>
+  </div>
+
+  <div id="drawerRoot"></div>
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast"></div>
+  <script src="./app.js"></script>
+</body>
+</html>

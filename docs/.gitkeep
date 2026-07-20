@@ -8,7 +8,7 @@
 |------|------|
 | `api/` | 接口契约、统一响应结构、错误码 |
 | `architecture/` | 分层架构、模块边界、关键技术决策 |
-| `database/` | 表设计、审计/逻辑删除约定、Flyway 说明 |
+| `database/` | 表设计、审计/逻辑删除、Flyway；含 [数据字典设计](database/dict-design.md) |
 | `development/` | 本地启动、环境配置、开发与协作流程 |
 | `product/` | 产品需求、范围、业务规则 |
 | `prototype/` | 原型 / 交互稿索引与存放约定 |
