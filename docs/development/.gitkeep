@@ -5,7 +5,7 @@
 ## 已有文档
 
 - [backend-conventions.md](./backend-conventions.md) — 后端开发规范（分层、响应、异常、Flyway 等）
-- [git-commit-conventions.md](./git-commit-conventions.md) — Git 提交与分支命名规范
+- [git-commit-conventions.md](./git-commit-conventions.md) — Git 提交与分支命名规范（Cursor skill：`git-commit`）
 
 ## 建议继续补充
 

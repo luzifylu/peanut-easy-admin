@@ -58,5 +58,5 @@ peanut-easy-admin/
 - 严禁在仓库根目录直接存放源码。
 - 前后端接口通信由前端 `api/` 统一封装；后端 Controller 与 Service 分层隔离。
 - 规范、流程与开发文档优先写入 `docs/`，建议 Markdown，重要约定及时更新。
-- Git 提交遵循 [docs/development/git-commit-conventions.md](docs/development/git-commit-conventions.md)。
+- Git 提交遵循 [docs/development/git-commit-conventions.md](docs/development/git-commit-conventions.md)；可用 Cursor skill `git-commit` 按规范执行提交。
 - 具体规范以 `docs/` 与项目宪章为准。

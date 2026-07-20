@@ -13,4 +13,4 @@
 | `product/` | 产品需求、范围、业务规则 |
 | `prototype/` | 原型 / 交互稿索引与存放约定 |
 
-工程目录总览见仓库根目录 `Agents.md`；治理原则见 `.specify/memory/constitution.md`。
+工程目录总览见仓库根目录 [README.md](../README.md) 与 [Agents.md](../Agents.md)；治理原则见 `.specify/memory/constitution.md`。
